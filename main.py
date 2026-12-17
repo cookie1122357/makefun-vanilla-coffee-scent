@@ -1,11 +1,19 @@
-"""Luxury Vanilla Coffee Room Scent Recipe entry (v1 draft)."""
+"""Luxury Vanilla Coffee Room Scent Recipe entry.
+
+Final: kitchen-ingredient simmer pot with exact quantities, gentle
+heat steps and a scent description; room only, no skin, no solvents.
+"""
 
 import os
 
 TEXT = (
-    "Simmer 30 g coffee beans, 15 ml vanilla extract and 2 cinnamon "
-    "sticks in 500 ml water on the lowest heat, topping up so it never "
-    "boils dry. Warm coffee-shop scent; room only, not for skin."
+    "Room-only vanilla-coffee simmer scent: put 750 g water, 20 g "
+    "lightly crushed coffee beans, 3 g cinnamon stick, 6 g fresh "
+    "orange peel and 5 g split vanilla bean in a small pot. Bring "
+    "just to a simmer, then keep on the lowest heat 20-30 minutes; "
+    "add water if needed and never let it boil dry. It smells like "
+    "warm coffee, sweet vanilla and gently spiced citrus. Never "
+    "leave it unattended; room scent only, not for skin."
 )
 
 LIMIT = 800
